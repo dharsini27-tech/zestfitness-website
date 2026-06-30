@@ -1,0 +1,1090 @@
+body{
+    background-color: black;
+      overflow-x: hidden;
+}
+*{
+    padding: 0px;
+    margin:0px;
+}
+div.alert {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: black;
+    color: white;
+    padding: 15px 35px;
+    z-index: 1000;
+}
+
+h5 {
+    margin: 0; 
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.alter i{
+    font-size: 20px;
+}
+
+
+div.h1 {
+    position: fixed;
+    top: 40px;   
+    left: 0;
+    width: 100%;
+    top:40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    color: black;
+    padding: 10px 40px;
+    z-index: 1000;
+     box-shadow: 0 10px 25px  rgba(232, 62, 111,0.4); 
+  transition: transform 0.6s ease-in,box-shadow 0.6s ease-in;
+    
+}
+h1.scrolled{
+    
+   box-shadow: 0 10px 25px rgba(232, 62, 111,0.4);
+      transform: translate y(22px);
+
+}
+
+/* Logo */
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+/* Navigation */
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+/* Make Home Pink */
+.nav ul li:first-child a {
+    color:rgb(232, 62, 111);
+}
+.nav ul li.franchise a {
+    background-color: rgb(232, 62, 111);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 1px;
+    text-decoration: none;
+}
+.join a {
+    text-decoration: none;
+    background-color: rgb(232, 62, 111);
+    color: white;
+    padding: 31px 43px;
+    position: relative;
+    right:49px;
+   
+   
+}
+.icons {
+    display: flex;
+    align-items: center;
+    
+}
+
+/* Search icon */
+.icons .bx-search {
+    font-size: 20px;
+    cursor: pointer;
+    position: relative;
+    top:5px;
+}
+
+/* Bag background */
+.bag {
+    background-color: rgb(232, 62, 111);
+    padding: 8px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top:10px;
+     position: relative; 
+}
+
+/* Bag icon white */
+.bag i {
+    color: white;
+    font-size: 25px;
+    position: relative;
+   
+}
+
+
+/* Bag icon */
+.bag .bx-shopping-bag {
+    color: white;
+    font-size: 22px;
+}
+
+/* Search icon on top */
+.search-icon {
+   position: relative;
+   top:10px;
+    background: white;
+    color: rgb(232, 62, 111);
+    font-size: 12px;
+    padding: 4px;
+    border-radius: 50%;
+}
+.nav ul li a:hover {
+    color: rgb(232, 62, 111);
+}
+.nav ul li.franchise a:hover {
+    background-color: rgba(232, 62, 111, 0.8);
+    color: white;
+}
+div.join :hover {
+    background-color: gray;
+}
+div.img1{
+    width:100%;
+     margin-top: 80px;
+}
+div.img1 img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+}
+h1{
+    color:white;
+    position: relative;
+    bottom:450px;
+    justify-content: center;
+    text-align: center;
+    font-size: 60px;
+}
+h2{
+    color:white;
+    position: relative;
+    bottom:450px;
+    justify-content: center;
+    text-align: center;
+    font-size: 60px;
+}
+h4{
+    color:white;
+    position: relative;
+    bottom:450px;
+    justify-content: center;
+    text-align: center;
+    font-size: 25px;
+}
+.join1 a{
+     background-color: rgb(232, 62, 111);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    position: relative;
+    left:610px;
+    bottom:410px;
+    font-size: 16px;
+}
+.join1 a:hover{
+    background-color: gray;
+
+}
+.video{
+    position: relative;
+    left:190px;
+    bottom:210px;
+    border:white 2px solid;
+    display:inline-flex;
+}
+
+.head {
+    text-align: center;
+    font-size: 80px;
+    color: white;
+    position: relative;
+    bottom:170px;
+    left:30px;
+    font-family: 'Montserrat', sans-serif ;
+}
+.OUR {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    position: relative;
+    bottom:120px;
+}
+
+.card {
+    flex: 0 0 auto;   
+    width: 700px;
+    height: 370px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+.card img:hover{
+    filter:contrast(30%);
+    cursor:pointer;
+}
+.more img{
+    width: 50%;
+    height: 50%;
+    position: relative;
+    bottom:80px;
+
+}
+h6{
+    position: relative;
+    left:840px;
+    bottom:458px;
+    font-size: 40px;
+    color: white;
+}
+.content{
+    color:white;
+    position: relative;
+    left:850px;
+    bottom:430px;
+    line-height: 25px;
+   
+     font-family: 'Montserrat', sans-serif ;
+}
+.Learn1 {
+    color: white;
+    background-color: rgb(232, 62, 111);
+    text-decoration: none;
+    padding: 20px 30px;
+    border-radius: 30px;
+    display: inline-block;
+    position: relative;
+    bottom:400px;
+    left:850px;
+}
+.Learn1:hover{
+    background-color: grey;
+}
+.exc img{
+     width: 50%;
+     height: 40%;
+    position: relative;
+    bottom:330px;
+    left:720px;
+}
+h7{
+    position: relative;
+    left:150px;
+    bottom:758px;
+    font-size: 40px;
+    color: white;
+    font-family: 'Montserrat', sans-serif ;
+}
+.work{
+    color:white;
+    position: relative;
+    left:151px;
+    bottom:730px;
+    line-height: 19px;
+    font-family: 'Montserrat', sans-serif ;
+
+}
+.service{
+    color: white;
+    background-color: rgb(232, 62, 111);
+    text-decoration: none;
+    padding: 20px 50px;
+    border-radius: 30px;
+    display: inline-block;
+    position: relative;
+    bottom:680px;
+    left:147px;
+
+}
+.service:hover{
+    background-color: gray;
+}
+.top{
+    font-family: 'Montserrat', sans-serif ;
+    position: relative;
+    bottom:590px;
+
+}
+.fac{
+    display: flex;
+    
+    overflow-x: auto;
+  
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    position: relative;
+    bottom:540px;
+}
+.card1 img {
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+.card1 {
+    flex: 0 0 auto;   
+    width: 590px;
+    height: 390px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    transition: transform 0.4s ease;
+}
+.track {
+    display: flex;
+    
+    animation: scroll 10s linear infinite;
+}
+.card1 img:hover{
+    transform: scale(1.05);
+    cursor:pointer;
+   
+
+}
+.View{
+    text-decoration: none;
+    display:inline-flex;
+    background-color:rgb(232, 62, 111);
+    padding:15px 32px;
+    border-radius: 22px;
+    color:white;
+    font-family: 'Montserrat', sans-serif ;
+    position: relative;
+    bottom:500px;
+    left:700px;
+
+}
+.View:hover{
+    background-color: gray;
+}
+.lives{
+    position: relative;
+    bottom:470px;
+     font-family: 'Montserrat', sans-serif ;
+}
+.transform {
+    display: flex;
+    gap: 0px;
+    overflow-x: auto;
+     margin-top: -450px; 
+    
+  
+}
+
+.card2 {
+    flex: 0 0 340px;   /* 👈 medium size */
+    aspect-ratio: 700 / 988;
+    overflow: hidden;
+    background-color:rgb(78, 76, 76);
+    
+}
+
+.card2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+.card2 img:hover{
+    transform: scale(0.96);
+    cursor:pointer;
+}
+.client{
+     font-family: 'Montserrat', sans-serif ;
+     position: relative;
+     top:60px;
+
+}
+.client1 {
+    width: 340px;
+    height: 490px;
+    background-color: black;
+    border-radius: 160px 160px 0 0;
+    overflow: hidden;
+    position: relative;
+    top:100px;
+    left:200px;
+}
+
+.c1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+.talk{
+    background-color: white;
+    color:gray;
+    display:inline-flex;
+     font-family: 'Montserrat', sans-serif ;
+     line-height: 28px;
+     justify-content: center;
+    padding:0 30px;
+     position: relative;
+     left:500px;
+     bottom:100px;
+    }
+.client2 {
+    width: 340px;
+    height: 490px;
+    background-color: black;
+    border-radius: 160px 160px 0 0;
+    overflow: hidden;
+    position: relative;
+    top:100px;
+    left:240px;
+}
+
+.c2 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.talk1{
+    background-color: white;
+    color:gray;
+    display:inline-flex;
+     font-family: 'Montserrat', sans-serif ;
+     font-weight: bold;
+     line-height: 31px;
+     justify-content: center;
+    padding:0 30px;
+     position: relative;
+     left:557px;
+     bottom:90px;
+    }
+.testimonial {
+    display: none;
+}
+
+.testimonial.active {
+    display: block;
+}
+
+/* Dot buttons */
+.dots {
+    text-align: center;
+    position: relative;
+    bottom:50px;
+}
+
+.dot {
+    width: 5px;
+    height: 5px;
+    background: #ff2f6d;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: transparent;
+    border: 3px solid #ff2f6d;
+}
+.footbar{
+    background-color: white;
+    padding:500px 0;
+}
+.l1{
+    background-color: rgb(252, 252, 252);
+     width: 270px;   
+    height: auto;
+    position: relative;
+    left:150px;
+    bottom:450px;
+   
+}
+.address p{
+    font-weight: lighter;
+    position: relative;
+    bottom:410px;
+    left:180px;
+    line-height: 40px;
+}
+.social ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.social img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    position: relative;
+    bottom:400px;
+    left:180px;
+}
+.membership{
+    background: linear-gradient(0deg, rgb(128, 127, 127) 0%, rgb(192,184,184)86%);
+    width:35%;
+    height:1900px;
+    position: relative;
+    left:530px;
+    bottom:810px;
+    text-align:justify;
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    transition: background0.3s ease-out;
+}
+.membership.scrolled{
+   
+    background-color: lightgray;
+     
+}
+
+.freetrail{
+    position: relative;
+    top:65px;
+    left:70px;
+}
+.trail{
+    color:rgb(72, 71, 71);
+    font-size: 19px;
+    position: relative;
+    bottom: 17px;
+}
+.fill{
+color:rgb(114, 109, 109);
+
+
+}
+.firstname{
+    position: relative;
+    top:100px;
+
+}
+.firstname label{
+    position:relative;
+    left:64px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.firstname input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:10px;
+   
+}
+.firstname input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.firstname input:focus{
+    border-color: blue;
+}
+
+
+
+.lastname{
+    position: relative;
+    top:128px;
+}
+.lastname label{
+    position:relative;
+    left:64px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.lastname input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:10px;
+   
+}
+.lastname input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.lastname input:focus{
+    border-color: blue;
+}
+
+.phone{
+    position: relative;
+    top:150px;
+}
+.phone label{
+    position:relative;
+    left:62px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.phone input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:10px;
+    left:25px;
+   
+}
+.phone input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.phone input:focus{
+    border-color: blue;
+}
+.phone input:not(:placeholder-shown):invalid{
+    border-color:red;
+     border-radius:10px;
+
+}
+
+
+
+.Email{
+    position: relative;
+    top:200px;
+}
+.Email label{
+    position:relative;
+    left:62px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.Email input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    bottom:45px;
+    left:80px;
+   
+}
+.Email input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.Email input:focus{
+    border-color: blue;
+}
+.Email input:not(:placeholder-shown):invalid{
+    border-color:red;
+     border-radius:10px;
+
+}
+
+.choose{
+    position: relative;
+    top:170px;
+    left:62px;
+}
+input[type="radio"]{
+    appearance:none;        
+    width:18px;
+    height:18px;
+    border:1px solid black;
+    border-radius:50%;
+    position:relative;
+    margin-right:10px;
+    cursor:pointer;
+    background-color: white;
+}
+
+
+input[type="radio"]:checked::before{
+    content:"✓";
+    font-size:14px;
+    color:blue;
+    position:absolute;
+    top:-2px;
+    left:3px;
+}
+
+
+
+
+input[type="radio"]:hover{
+    border:1px solid black;
+    background-color:rgb(235, 229, 229);
+}
+
+.choose label{
+     color:rgb(78, 73, 73);
+}
+
+.message{
+    position: relative;
+    top:200px;
+    left:62px;
+    color:rgb(78, 73, 73);
+}
+.yourmessage label{
+    position:relative;
+    left:62px;
+    bottom:30px;
+    color:rgb(103, 101, 101);
+}
+.message input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    bottom:10px;
+    left:40px;
+   
+}
+.message input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:30px;
+}
+.message input:focus{
+    border-color: blue;
+}
+.copyright p{
+   
+    position: relative;
+    left:690px;
+    bottom:1790px;
+     color:rgb(103, 101, 101);
+}
+.street{
+    position: relative;
+    bottom:1760px;
+    left:540px;
+
+}
+.street label{
+    position:relative;
+    left:63px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.street input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:29px;
+    left:10px;
+
+   
+}
+.street input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:30px;
+}
+.street input:focus{
+    border-color: blue;
+}
+.street1{
+    position: relative;
+    bottom:1690px;
+    left:540px;
+
+}
+.street1 label{
+    position:relative;
+    left:60px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.street1 input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:29px;
+    left:-40px;
+}
+.street1 input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:30px;
+}
+.street1 input:focus{
+    border-color: blue;
+}
+.city{
+    position: relative;
+    bottom:1640px;
+    left:540px;
+
+}
+.city label{
+    position:relative;
+    left:60px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.city input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:22px;
+    left:50px;
+}
+.city input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.city input:focus{
+    border-color: blue;
+}
+.region{
+    position: relative;
+    bottom:1600px;
+    left:540px;
+
+}
+.region label{
+    position:relative;
+    left:60px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.region input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:22px;
+    left:-50px;
+}
+.region input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.region input:focus{
+    border-color: blue;
+}
+.postal{
+    position: relative;
+    bottom:1550px;
+    left:540px;
+
+}
+.postal label{
+    position:relative;
+    left:60px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+.postal input{
+    width:260px;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:20px ;
+    background:transparent;
+    position: relative;
+    top:22px;
+    left:-20px;
+}
+.postal input:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+.postal input:focus{
+    border-color: blue;
+}
+.country{
+    position: relative;
+    bottom:1500px;
+    left:590px;
+
+}
+.selectedcountry label{
+    position:relative;
+    left:90px;
+    bottom:30px;
+    color:rgb(78, 73, 73);
+}
+
+
+
+/* hover like your input style */
+.dropdown-btn:hover{
+    border:1px solid black;
+    border-radius:10px;
+    background-color:gainsboro;
+    padding:20px;
+}
+
+/* focus effect */
+.dropdown-list :focus{
+    border-color:blue;
+    outline:none;
+}
+#selected-country{
+    width:30%;
+    border:none;
+    outline:none;
+    font-size:16px;
+    padding:1px ;
+    background:transparent;
+    position: relative;
+    bottom:4px;
+    left:20px;
+}
+.dropdown-btn{
+    position: relative;
+    left:70px;
+    bottom:10px;
+     color:rgb(78, 73, 73);
+   width:20%;
+    padding:20px;
+    font-size:15px;
+    background:transparent;
+    display:flex-block;
+    justify-content:space-between;
+    cursor:pointer;
+    border: none;
+    outline: none ;
+}
+
+
+.dropdown-list{
+    list-style:none;
+    padding:20px;
+    margin:0;
+    border:1px solid gold;
+    border-radius:10px;
+    position:relative;
+    bottom:10px;
+    width:20%;
+    background:#f2f2f2;
+    display:none;
+     max-height: 240px;  
+    overflow-y: auto;
+    cursor: pointer; 
+}
+
+
+.dropdown-list li{
+    color:gold;
+    padding:15px;
+    font-size:15px;
+    cursor: pointer;
+}
+
+/* hover effect */
+.dropdown-list li:hover{
+    background:aqua;
+    color:gray;
+    cursor: pointer;
+}
+.dropdown-list.show{
+    display:block;
+
+}
+.arrow{
+    position: relative;
+    left:200px;
+    top:-1px;
+}
+.submit-btn{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:16px;
+    color:white;
+    border-radius:10px;
+    background-color:white;
+    background-color:rgb(232, 62, 111);
+    cursor:pointer;
+    border:none;
+    position: relative;
+    left:150px;
+    top:50px;
+}
+
+
+
+
+
+
+
+    
+   
+
+
+
+
+
+
+
+
+
+
+
+

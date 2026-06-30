@@ -1,0 +1,121 @@
+   
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+     font-family: 'Montserrat', sans-serif ;;
+}
+.body-content {
+    flex: 1;   /* 🔥 THIS CREATES THE GAP AUTOMATICALLY */
+    padding: -10px;
+}
+ *{
+        padding:0;
+        margin:0;
+    }
+
+.abouth1 {
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    margin-top: 210px; /* 👈 ADD THIS */
+    text-align: center;
+   
+}
+.aboutp1{
+    color:white;
+    font-size:20px;
+    position: relative;
+    left:300px;
+    top:30px;
+
+    font-weight: lighter;
+    line-height: 30px;
+
+}
+
+.abouth2{
+    color:white;
+    font-size:30px ;
+    font-weight:normal;
+    position: relative;
+    top:110px;
+    left:250px;
+    line-height: 45px;
+    word-spacing:5px;
+    
+}
+.aboutimg img{
+    height:450px;
+    width:550px;
+    object-fit: cover;
+    position:relative;
+    left: 800px;
+    top:40px;
+    overflow-y: scroll;
+    transition:transform 0.3s ease;
+   
+}
+.aboutp2{
+    color: white;
+    position: relative;
+    bottom:300px;
+    left:250px;
+    font-weight: lighter;
+}
+.abouth3{
+    color:white;
+    font-size: 50px;
+    position: relative;
+    bottom:120px;
+    left:580px;
+}
+.aboutf1 img{
+     height:320px;
+    width:250px;
+    object-fit: cover;
+    position: relative;
+    left:400px;
+    bottom:50px;
+    }
+.f-name{
+    background-color: rgb(220, 220, 220);
+    width:170px;
+    height:70px;
+    position: relative;
+    left:500px;
+    bottom:110px;
+   
+}
+.f-name .n1{
+    margin-left: 10px;
+    color:rgb(93, 90, 90);
+    font-size: 18px;
+}
+.aboutf2 img{
+     height:320px;
+    width:250px;
+    object-fit: cover;
+    position: relative;
+    left:250px;
+    bottom:300px;
+    }
+    .f1-name{
+    background-color: rgb(220, 220, 220);
+    width:170px;
+    height:70px;
+    position: relative;
+    left:350px;
+    bottom:370px;
+   
+}
+.f1-name .n2{
+    margin-left: 10px;
+    color:rgb(93, 90, 90);
+    font-size: 18px;
+}
+
+   
+    
+    

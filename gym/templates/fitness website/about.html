@@ -1,0 +1,619 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>ABOUT | zest fitness studio</title>
+    <link rel="stylesheet" href="{% static 'css/gym/home.css'%}">
+    <link rel="stylesheet" href ="{% static 'css/gym/about.css'%}">
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/3.0.7/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="alert"><i class="bx bx-alert-circle" ></i>
+    <h5> We're commited to a clean and safe facility.view our policies here. </h5>
+    </div>
+    <div class ="h1">
+    <div class="logo">
+        <img src="{% static 'images/gym/logo.png'%}" alt="logo">
+    </div>
+        <div class="nav">
+            <ul>
+            <li> <a href="{%url 'home'%}">Home</a></li>
+            <li class="About"><a href="{%url 'about'%}">About</a></li>
+            <li class="Facilities"><a href="{%url  'facilities'%}">Facilities</a></li>
+            <li calss="Services"><a href="{%url  'services'%}">Services</a></li>
+            <li clas="Branches"><a href="{%url  'branches'%}">Branches</a></li>
+           
+            <li class="franchise"><a href="{%url 'own-franchise'%}">own-franchise</a></li>
+           </ul>
+    </div>
+    <div class="icon">
+    <div class="bag"><i class="bx bx-shopping-bag"></i></div>
+    <div class="search"><i class="bx bx-search"></i></div>
+    </div>
+    <div class="join">
+        <a href="Join Now">Join Now</a>
+    </div>
+    </div>
+    <div class="body-content">
+        <div class="abouth1">
+        Welcome to the Fit Family
+    </div>
+   
+    <div class="aboutp1">
+        We believe the quality of our health determines the quality of our lives—and nothing is more important than that. <br>
+        we believe fitness is about strenghting and conditioning your body  and mind so you can get out there,explore<br>
+        the world , seek new adventures and be the person you were meant to be.
+    </div>
+    
+        
+    <div class="abouth2">
+        If you want to be healthy and <br>
+        happy , we want to help!
+    </div>
+    <div class="aboutimg">
+        <img src="{% static 'images/gym/about img.png'%}" alt="img">
+    </div>
+    <div class="aboutp2">
+        At zest fitness studio, We believe getting fit should be FUN,varied,<br>
+        and done with friends.There is power in being  part of the community<br>
+        of like-minded individuals that supports us,share our experiences,<br>
+        and celebrate our success.<br><br><br>
+        There's no one right way to train.Your goals are unique,which is <br>
+        why we offer various program options.whether you're looking just<br>
+        to get fit ,get strong, or fuel your competivite fire,we have a<br>
+        program fro you.<br>
+        we listen to what you're looking to achieve, then lay out the best<br>
+        path to get there.No prior experience is required.
+
+   
+    </div>
+    <div class="abouth3">
+        FOUNDERS
+    </div>
+    <div class="aboutf1">
+        <img src="{% static 'images/gym/F1.png'%}" alt="F1">
+    </div>
+    <div class="f-name">
+        <div class="n1">
+            MUSTHAFA V K
+            <P>FOUNDER</P>
+        </div>
+         <div class="aboutf2">
+        <img src="{% static 'images/gym/F2.png'%}"  alt="F2">
+    </div>
+    <div class="f1-name">
+        <div class="n2">
+            JYOTI PARIKH
+            <P>FOUNDER</P>
+        </div>
+    </div>
+
+    </div>
+    
+   
+ <div class="footbar">
+                          <img class="l1" src="{% static 'images/gym/l1.png'%}">
+                        <div class="address">
+                            <p>
+                            Bangalore, Karnataka<br>
+                            zestfitnessstudio2022@gmail.com<br>
+                            09845743430 / 07411347411 /<br>
+                            09019522282 / 8123363960 / <br>
+                            8123363950/8861818081/9036053503<br>
+                            </p>
+                            <div class="social">
+                               <ul>
+                                <li>
+                                <a href="https://www.instagram.com/zestfitnessstudiohsrlayout/" target="_blank">
+                                <img src="{% static 'images/gym/insta.png'%}" alt="instagram">
+                                </a>
+                                </li>
+                                <li>
+                                <a href="https://www.facebook.com/ZestFitnessStudioHSRLayoutSector7/" target="_blank">
+                                    <img src="{% static 'images/gym/fb.png'%}" alt="facebook">
+                                </a>
+                                </li>
+                                <li>
+                                
+                                <a href="https://x.com/zestfitness_1" target="_blank">
+                                    <img src="{% static 'images/gym/twitter.png'%}" alt="twitter">
+                                    </a>
+                                    </li>
+                                <li>
+                                <a href="https://www.linkedin.com/company/zest-fitness-blr/?originalSubdomain=in" target="_blank">
+                                    <img src="{% static 'images/gym/linkdin.png'%}" alt="linkdin">
+                                </a>
+                                </li>
+                                <li>
+                                <a href="https://www.youtube.com/channel/UCIYGBPofYVxBtwZnayAe0cQ" target="_blank">
+                                    <img src="{% static 'images/gym/youtube.png'%}" alt="youtube">
+                                </a>
+                                </li>
+                               
+                               </ul> 
+                            </div>
+                             </div>
+                             <form class="POST" id="membership" onsubmit="validateForm(event)">
+                          {% csrf_token %}
+                        <div class="membership">
+                            <div class="freetrail">
+                             <p class="trail">Not a Member? Get a 1 Day Free-Trial</p>
+                              <p class="fill">
+                                 Fill out the form below and a sales rep <br>
+                                  will get in touch shortly.
+                                  </p>
+                                </div>
+                                  <div class="firstname">
+                                  <label for="FirstName">First Name</label>
+                                   <input type="text" id="FirstName" placeholder="First Name">
+                                   <div class="error"></div>
+                                     </div>
+
+                                <div class="lastname">
+                                    <label for ="LastName">Last Name</label>
+                                    <input type ="text" id="LastName" placeholder="Last Name">
+                                    <div class="error"></div>
+                                </div>
+                                <div class="phone">
+                                    <label for="Phone">Phone*</label>
+                                    <input type="tel" id="Phone" placeholder="Phone" pattern="[0-9]+" required>
+                                    <div class="error"></div>
+                                </div>
+                                <div class="Email">
+                                    <label for="Email">Email*</label><br><br>
+                                    <input type="email" id="Email" placeholder="Email" required >
+                                    <div class="error"></div>
+                                </div>
+                                <div class="choose">
+                                    <label for="Choose">Choose Branch*<br><br>
+                                    <input type="radio">Zest 1 HSR Sector 7<br>
+                                    <input type="radio">Zest 2 HSR Sector 6<br>
+                                    <input type="radio">Zest 3 Ecity Phase 1<br>
+                                    <input type="radio">Zest 4 HSR Sector 1<br>
+                                    <input type="radio">Zest 5 Sarjpur<br>
+                                    <input type="radio">Zest 6 Koramangala<br>
+                                    <input type="radio">Zest 7 Sarjpur 2<br>
+                                    <input type="radio">Zest 8 kothanur<br>
+                                    <input type="radio">Zest 9 Sarjpur 3
+                                    </label>
+                                    </div>
+
+                                    <div class="message">
+                                        <label for="YourMessage">Your Message*</label><br><br>
+                                        <input type="text" id="message" placeholder="Enter text here">
+                                        </div>
+                                        </div>
+                                         <div class="copyright">
+                                         <p>&copy; 2023 by Zest Fitness Studio.</p>
+                                         </div>
+                                         <div class="street">
+                                         <label for="street">Street Address</label>
+                                         <input type="text" id="street" placeholder="Street Address">
+                                         </div>
+                                         <div class="street1">
+                                         <label for="street1">Street Address Line 2</label>
+                                         <input type="text" id="street1" placeholder="Street Address Line 2">
+                                         </div>
+                                         <div class="city">
+                                         <label for="city">City</label>
+                                         <input type="text" id="city" placeholder="City">
+                                         </div>
+                                         <div class="region">
+                                         <label for="region">Region/State/Province</label>
+                                         <input type="region" id="region" placeholder="Region/State/Province">
+                                         </div>
+                                         <div class="postal">
+                                         <label for="region">Postal/Zip Code</label>
+                                         <input type="postal" id="postal" placeholder="Postal/Zip Code">
+                                         </div>
+                                         <div class="country">
+                                          <label for="country">Country</label>
+
+                                          <div class="country-dropdown">
+                                            <div class="dropdown-btn">
+                                              <input type="text" id="selected-country" placeholder="Country">
+                                                <span class="arrow">⌃</span>
+                                            </div>
+                                             <ul class="dropdown-list">
+                                            <li>Afghanistan</li>
+                                            <li>Albania</li>
+                                             <li>Algeria</li>
+                                              <li>Andorra</li>
+                                              <li>Angola</li>
+                                             <li>Antigua and Barbuda</li>
+                                              <li>Argentina</li>
+                                              <li>Armenia</li>
+                                             <li>Australia</li>
+                                              <li>Austria</li>
+                                              <li>Azerbaijan</li>
+                                              <li>Bahamas</li>
+                                               <li>Bahrain</li>
+                                               <li>Bangladesh</li>
+                                               <li>Barbados</li>
+                                               <li>Belarus</li>
+                                                <li>Belgium</li>
+                                                <li>Belize</li>
+                                                <li>Benin</li>
+                                                <li>Bhutan</li>
+                                               <li>Bolivia</li>
+                                               <li>Bosnia and Herzegovina</li>
+                                               <li>Botswana</li>
+                                               <li>Brazil</li>
+                                               <li>Brunei</li>
+                                               <li>Bulgaria</li>
+                                                <li>Burkina Faso</li>
+                                                <li>Burundi</li>
+                                               <li>Cabo Verde</li>
+                                                <li>Cambodia</li>
+                                              <li>Cameroon</li>
+                                              <li>Canada</li>
+                                              <li>Central African Republic</li>
+                                               <li>Chad</li>
+                                                <li>Chile</li>
+                                              <li>China</li>
+                                               <li>Colombia</li>
+                                                <li>Comoros</li>
+                                             <li>Congo</li>
+                                              <li>Costa Rica</li>
+                                              <li>Croatia</li>
+                                              <li>Cuba</li>
+                                             <li>Cyprus</li>
+                                             <li>Czech Republic</li>
+                                             <li>Denmark</li>
+                                             <li>Djibouti</li>
+                                             <li>Dominica</li>
+                                             <li>Dominican Republic</li>
+
+                                               <li>Ecuador</li>
+                                               <li>Egypt</li>
+                                                <li>El Salvador</li>
+                                               <li>Equatorial Guinea</li>
+                                              <li>Eritrea</li>
+                                              <li>Estonia</li>
+                                              <li>Eswatini</li>
+                                                <li>Ethiopia</li>
+
+                                              <li>Fiji</li>
+                                                <li>Finland</li>
+                                              <li>France</li>
+                                               <li>Gabon</li>
+                                               <li>Gambia</li>
+                                             <li>Georgia</li>
+                                             <li>Germany</li>
+                                                <li>Ghana</li>
+                                                <li>Greece</li>
+                                                <li>Grenada</li>
+                                                <li>Guatemala</li>
+                                              <li>Guinea</li>
+                                                <li>Guinea-Bissau</li>
+                                             <li>Guyana</li>
+
+                                             <li>Haiti</li>
+                                              <li>Honduras</li>
+                                              <li>Hungary</li>
+                                              <li>Iceland</li>
+                                               <li>India</li>
+                                                <li>Indonesia</li>
+                                                <li>Iran</li>
+                                              <li>Iraq</li>
+                                               <li>Ireland</li>
+                                              <li>Israel</li>
+                                             <li>Italy</li>
+
+                                              <li>Jamaica</li>
+                                             <li>Japan</li>
+                                              <li>Jordan</li>
+
+                                             <li>Kazakhstan</li>
+                                              <li>Kenya</li>
+                                              <li>Kiribati</li>
+                                              <li>Kuwait</li>
+                                              <li>Kyrgyzstan</li>
+
+                                              <li>Laos</li>
+                                              <li>Latvia</li>
+                                              <li>Lebanon</li>
+                                               <li>Lesotho</li>
+                                             <li>Liberia</li>
+                                              <li>Libya</li>
+                                             <li>Liechtenstein</li>
+                                              <li>Lithuania</li>
+                                               <li>Luxembourg</li>
+
+                                                <li>Madagascar</li>
+                                              <li>Malawi</li>
+                                              <li>Malaysia</li>
+                                              <li>Maldives</li>
+                                              <li>Mali</li>
+                                               <li>Malta</li>
+                                              <li>Marshall Islands</li>
+                                               <li>Mauritania</li>
+                                               <li>Mauritius</li>
+                                             <li>Mexico</li>
+                                               <li>Micronesia</li>
+                                                <li>Moldova</li>
+                                               <li>Monaco</li>
+                                              <li>Mongolia</li>
+                                                <li>Montenegro</li>
+                                              <li>Morocco</li>
+                                              <li>Mozambique</li>
+                                                <li>Myanmar</li>
+
+                                               <li>Namibia</li>
+                                              <li>Nauru</li>
+                                               <li>Nepal</li>
+                                              <li>Netherlands</li>
+                                             <li>New Zealand</li>
+                                             <li>Nicaragua</li>
+                                              <li>Niger</li>
+                                             <li>Nigeria</li>
+                                               <li>North Korea</li>
+<li>North Macedonia</li>
+<li>Norway</li>
+
+<li>Oman</li>
+
+<li>Pakistan</li>
+<li>Palau</li>
+<li>Panama</li>
+<li>Papua New Guinea</li>
+<li>Paraguay</li>
+<li>Peru</li>
+<li>Philippines</li>
+<li>Poland</li>
+<li>Portugal</li>
+
+<li>Qatar</li>
+
+<li>Romania</li>
+<li>Russia</li>
+<li>Rwanda</li>
+
+<li>Saint Kitts and Nevis</li>
+<li>Saint Lucia</li>
+<li>Saint Vincent and the Grenadines</li>
+<li>Samoa</li>
+<li>San Marino</li>
+<li>Sao Tome and Principe</li>
+<li>Saudi Arabia</li>
+<li>Senegal</li>
+<li>Serbia</li>
+<li>Seychelles</li>
+<li>Sierra Leone</li>
+<li>Singapore</li>
+<li>Slovakia</li>
+<li>Slovenia</li>
+<li>Solomon Islands</li>
+<li>Somalia</li>
+<li>South Africa</li>
+<li>South Korea</li>
+<li>South Sudan</li>
+<li>Spain</li>
+<li>Sri Lanka</li>
+<li>Sudan</li>
+<li>Suriname</li>
+<li>Sweden</li>
+<li>Switzerland</li>
+<li>Syria</li>
+
+<li>Taiwan</li>
+<li>Tajikistan</li>
+<li>Tanzania</li>
+<li>Thailand</li>
+<li>Timor-Leste</li>
+<li>Togo</li>
+<li>Tonga</li>
+<li>Trinidad and Tobago</li>
+<li>Tunisia</li>
+<li>Turkey</li>
+<li>Turkmenistan</li>
+<li>Tuvalu</li>
+
+<li>Uganda</li>
+<li>Ukraine</li>
+<li>United Arab Emirates</li>
+<li>United Kingdom</li>
+<li>United States</li>
+<li>Uruguay</li>
+<li>Uzbekistan</li>
+
+<li>Vanuatu</li>
+<li>Vatican City</li>
+<li>Venezuela</li>
+<li>Vietnam</li>
+
+<li>Yemen</li>
+
+<li>Zambia</li>
+<li>Zimbabwe</li>
+                                            
+                                          </ul>
+                                          <div class="error"></div> 
+                                          </div>
+                                          <button type="submit" class="submit-btn">
+                                            Submit
+                                          </button>
+                                          </div>
+
+
+                                         </div>
+                                        </form>
+                                        
+                                       
+                                      
+
+
+                                    
+
+
+
+
+
+                                    
+
+
+
+                                
+                            
+                            
+                      
+                        
+                  
+                  
+<script>
+  function validateForm(event) {
+    event.preventDefault();
+
+    const firstname = document.getElementById("FirstName");
+    const lastname = document.getElementById("LastName");
+    const email = document.getElementById("Email");
+    const phone = document.getElementById("Phone");
+    const country = document.getElementById("selected-country");
+    const membership = document.getElementById("membership");
+
+    const firstnameval = firstname.value.trim();
+    const lastnameval = lastname.value.trim();
+    const emailval = email.value.trim();
+    const phoneval = phone.value.trim();
+    const countryval = country.value.trim();
+
+    let isValid = true;
+    let firstErrorElement = null;
+
+    if (firstnameval === "") {
+        setError(firstname, "First name is required");
+        isValid = false;
+        if (!firstErrorElement) firstErrorElement = firstname;
+    } else {
+        setSuccess(firstname);
+    }
+
+    if (lastnameval === "") {
+        setError(lastname, "Last name is required");
+        isValid = false;
+        if (!firstErrorElement) firstErrorElement = lastname;
+    } else {
+        setSuccess(lastname);
+    }
+
+    if (emailval === "") {
+        setError(email, "Email is required");
+        isValid = false;
+        if (!firstErrorElement) firstErrorElement = email;
+    } else {
+        setSuccess(email);
+    }
+
+    if (phoneval === "") {
+        setError(phone, "Phone number is required");
+        isValid = false;
+        if (!firstErrorElement) firstErrorElement = phone;
+    } else {
+        setSuccess(phone);
+    }
+
+    if (countryval === "") {
+        setError(country, "Please select a country");
+        isValid = false;
+        if (!firstErrorElement) firstErrorElement = country;
+    } else {
+        setSuccess(country);
+    }
+
+    if (!isValid) {
+        firstErrorElement.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+        firstErrorElement.focus();
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+
+    membership.reset();
+
+    return true;
+}
+
+function setError(element, message) {
+    const errorDisplay = element.parentElement.querySelector(".error");
+
+    if (errorDisplay) {
+        errorDisplay.innerText = message;
+    }
+
+    element.style.border = "2px solid red";
+}
+
+function setSuccess(element) {
+    const errorDisplay = element.parentElement.querySelector(".error");
+
+    if (errorDisplay) {
+        errorDisplay.innerText = "";
+    }
+
+    element.style.border = "2px solid green";
+}
+
+/* Country Dropdown */
+
+const input = document.getElementById("selected-country");
+const list = document.querySelector(".dropdown-list");
+const countries = document.querySelectorAll(".dropdown-list li");
+
+if (input && list) {
+
+    input.addEventListener("click", function () {
+        list.classList.toggle("show");
+    });
+
+    countries.forEach(function (country) {
+
+        country.addEventListener("click", function () {
+
+            input.value = this.innerText;
+            list.classList.remove("show");
+
+        });
+
+    });
+
+}
+  
+
+</script>
+                             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+</body>
+</html>

@@ -1,0 +1,183 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+     font-family: 'Montserrat', sans-serif ;
+}
+
+header,main,footer{
+    margin:0;
+}
+.s h2{
+    text-align: center;
+    color: white;
+
+}
+.body-content2{
+     background-color: black;
+     color: white;
+     padding: 40px;
+     display: flex;
+     justify-content: center;
+    
+     
+}
+
+.s{
+    text-align: center;
+    font-size: 40px;
+    position: relative;
+    top:140px;
+    color:white;
+    font-weight:bolder;
+    
+}
+.s p{
+    text-align: left;
+    font-weight:90;
+    font-size: 20px;
+    position: relative;
+    left:30px;
+    top:40px;
+    line-height: 26px;
+}
+.container{
+    display: flex;
+    gap:80px;
+    flex-wrap: wrap;
+}
+.general{
+     width: 250px;
+    
+
+}
+.general img{
+    width:250px;
+    height:400px;
+    border:5px solid white;
+    overflow: hidden;
+    position: relative;
+    top:170px;
+    left:120px;
+    gap:10px;
+      transition: transform 1.5s ease;
+}
+h6{
+    background-color: white;
+    color:rgb(96, 95, 95);
+    display: inline-block;
+    font-size:20px ;
+    padding:20px 8px;
+    padding-bottom: 40px;
+    position: relative;
+    top:89px;
+    left:136px;
+    width:250px;
+}
+.read-more {
+
+    background-color: #e83e6f;
+
+    color: white;
+
+    padding: 9px 26px;
+
+    margin: 15px;
+
+    display: inline-block;
+    overflow: hidden;
+    position: relative;
+    left:135px;
+    top:35px;
+}
+.row {
+
+    display: flex;
+
+    gap: 80px;
+    position: relative;
+    bottom:170px;
+    left:5x;
+
+}
+.general:hover img{
+    cursor: pointer;
+    filter:contrast(50%);
+    cursor:pointer;
+     transform: scale(1.08);
+}
+.card:hover .overlay {
+
+    background: white;     
+
+}
+
+.mem h4{
+    font-size:80px;
+    color:white;
+    position: relative;
+    top:-60px;
+}
+.mem img{
+    width:470px;
+    height:507px;
+    
+}
+.images{
+    display:flex;
+    gap:20px;
+    width: max-content;
+    transition: transform 1.5s ease;
+}
+.img2{
+    position: relative;
+    bottom:6px;
+   
+}
+.slider1 {
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    width: 100%;
+}
+.images img {
+
+   
+height: auto;
+
+    flex-shrink: 0;   
+
+}
+.images img:hover{
+    transform: scale(1.08);
+    
+}
+.footbar{
+    position: relative;
+    top:50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+

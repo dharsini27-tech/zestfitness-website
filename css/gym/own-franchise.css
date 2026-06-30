@@ -1,0 +1,82 @@
+body{
+    background-color: ;
+}
+main{
+    display: flex;
+    gap:60px;
+  
+    
+}
+.own img{
+    width:500px;
+    height:780px;
+    position: relative;
+    top:190px;
+    left:10px;
+    
+}
+.own h1{
+    font-size: 40px;
+    position: relative;
+    top:-320px;
+    right:-10px;
+
+}
+.own p{
+    color:white;
+    position: relative;
+    top:-300px;
+    left:100px;
+    font-size: 20px;
+
+}
+/* Grey form box */
+.appli {
+    width: 800px;
+    height: 780px;
+    background-color: #d3d3d3;
+    padding: 80px 70px;
+    box-sizing: border-box;
+    position: relative;
+    top:190px;
+}
+/* Apply styles ONLY inside .form1 */
+.form1 label {
+    display: block;
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.form1 input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #999;
+    background: transparent;
+    padding: 10px 5px;
+    outline: none;
+}
+
+.form1 .form-group1 {
+    margin-bottom: 50px;
+}
+
+.form1 button {
+    width: 100%;
+    padding: 20px;
+    background-color: #ff3b7f;
+    color: white;
+    border: none;
+}
+
+ 
+.footbar{
+  
+    margin-top:140px;
+}
+
+
+
+
+
+    
